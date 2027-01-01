@@ -23,21 +23,21 @@
     "@comunidad/shared": "workspace:*",
     "@hono/node-server": "^2.2.0",
     "@hono/vercel": "^1.0.1",
-    "@vercel/blob": "^2.8.2",
+    "@vercel/blob": "^3.0.1",
     "better-auth": "^1.7.32",
     "drizzle-orm": "^0.45.4",
-    "hono": "^4.13.28",
-    "postgres": "^3.4.9",
-    "resend": "^6.34.1",
+    "hono": "^5.0.6",
+    "postgres": "^4.4.0",
+    "resend": "^6.51.2",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@electric-sql/pglite": "^0.5.11",
-    "@electric-sql/pglite-socket": "^0.2.14",
-    "@types/node": "^26.6.5",
+    "@electric-sql/pglite": "^0.6.4",
+    "@electric-sql/pglite-socket": "^0.3.5",
+    "@types/node": "^26.6.12",
     "drizzle-kit": "^0.31.11",
     "tsup": "^9.0.0",
-    "tsx": "^4.23.15",
-    "vitest": "^5.0.5"
+    "tsx": "^4.23.18",
+    "vitest": "^5.1.2"
   }
 }
